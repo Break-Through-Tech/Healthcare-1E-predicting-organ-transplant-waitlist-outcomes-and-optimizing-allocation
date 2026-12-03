@@ -12,11 +12,10 @@
 ---
 
 ## 🎯 **Project Highlights**
-
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
+- Developed machine learning models for predicting adverse events prior to transplantation and predicting survival of those on kidney transplant waitlists.
 - Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+- Generated actionable insights to inform business decisions at MediMate Foundation.
+- Implemented fairness audits to address industry constraints or expectations.
 
 ---
 
