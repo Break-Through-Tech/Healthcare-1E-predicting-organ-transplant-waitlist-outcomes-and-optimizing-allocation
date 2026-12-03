@@ -90,7 +90,12 @@ Not only does this project have real-world potential, but it will give us the ha
 ## 📈 **Results & Key Findings**
 
 ### Tree Ensembles
-- The best model on 35 configurations had an accuracy or 0.66, precision of 0.25, a recall of 0.71, and an f1 score of 0.37. This shows how the model was not balanced on both classes, and performed much better on the positive class. 
+The best model across 35 configurations achieved an accuracy of 0.66, precision of 0.25, recall of 0.71, and an F1 score of 0.37. The high recall but low precision suggests that the model identified many instances of the target class but also produced a large number of false positives. This indicates poor balance between precision and recall and overall weak performance in distinguishing between the two classes.
+
+- As seen in the below bar chart, gradient boosting performed only marginally better than random forests.
+
+<img width="2068" height="1520" alt="image" src="https://github.com/user-attachments/assets/52249ba8-97dc-41cb-9efb-2af44b5af85e" />
+
 
 ### Logistic Regression
 - Performance metrics (e.g., Accuracy, F1 score, RMSE)
