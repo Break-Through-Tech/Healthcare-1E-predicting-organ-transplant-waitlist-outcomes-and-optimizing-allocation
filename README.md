@@ -94,7 +94,7 @@ The best model across 35 configurations achieved an accuracy of 0.66, precision 
 
 - As seen in the below bar chart, gradient boosting performed only marginally better than random forests.
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/52249ba8-97dc-41cb-9efb-2af44b5af85e" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/52249ba8-97dc-41cb-9efb-2af44b5af85e" />
 
 
 ### Logistic Regression
