@@ -136,7 +136,7 @@ The best model across 35 configurations achieved an accuracy of 0.66, precision 
 
 ## 🙏 **Acknowledgements**
 
-Thank you to our challenge advisor and coach Beth Parnell for guiding us, supporting us, and keeping us on track in this project.
+Thank you to our challenge advisor and coach Beth Parnell for guiding us, supporting us, and keeping us on track in this project. Thank you to MediMate foundation for this challenge. 
 
 ---
 
