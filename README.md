@@ -49,6 +49,8 @@ Not only does this project have real-world potential, but it will give us the ha
 ## 📊 **Data Exploration**
 - The OPTN Kidney Transplant Waitlist dataset was used, provided in a GZIP archive of 20.3 MB, containing 494,862 rows and 38 columns. 
 - Data exploration and preprocessing approaches
+
+### Insights
 - Insights from your Exploratory Data Analysis (EDA)
 - Challenges and assumptions when working with the dataset(s)
 - Plots, charts, heatmaps, feature visualizations, sample dataset images
