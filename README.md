@@ -100,10 +100,34 @@ The best model across 35 configurations achieved an accuracy of 0.66, precision 
 
 
 ### Logistic Regression
-- Performance metrics (e.g., Accuracy, F1 score, RMSE)
-- How your model performed
-- Insights from evaluating model fairness
-- Visualizations: Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+
+**Performance metrics** (test set, 88,278 listings, 1-year adverse rate 3.87%)
+
+| Metric | Result | Target |
+| --- | --- | --- |
+| ROC-AUC | 0.682 | ≥ 0.78 |
+| PR-AUC | 0.088 (2.3x base rate) | ≥ 0.65 |
+| Brier score | 0.036 (2% better than base rate) | ≤ 0.18 |
+| Top-decile lift | 2.51 | ≥ 2.5 |
+
+**How the model performed**
+- Well calibrated: predicted risks match observed rates, from about 1% in the lowest-risk tenth of patients to about 10% in the highest.
+- Ranks patients into higher- and lower-risk groups (lift target met) but cannot identify individuals who will have an event.
+- ROC-AUC stayed at about 0.68 across feature sets, `C` values and 1-, 3- and 5-year windows, so the limit is the information in listing-day features, not the model.
+- PR-AUC 0.65 is not realistic at a 3.9% base rate.
+- Strongest predictors: older age, low BMI, lower functional status, inactive status at listing, and missing BMI or functional status.
+
+**Fairness** (target: subgroup AUC gap < 0.05)
+- Sex: gap 0.015. Met.
+- Race/ethnicity: gap 0.061. Missed; `ETHCAT` 2 scores lower (AUC 0.637) and its confidence interval does not overlap the others.
+- Blood type: gap 0.087. Missed, but likely noise from the small AB group (111 events).
+- Region: gap 0.057. Missed by a small margin.
+- Region and race/ethnicity effects partly reflect access to transplant, since transplanted patients are labelled 0.
+
+**Visualizations**
+
+<img width="260" alt="Calibration curve" src="https://github.com/user-attachments/assets/7a980711-50ba-44e6-ba59-59d798c4c61e" /> <img width="580" alt="Age and BMI effects" src="https://github.com/user-attachments/assets/e1db034c-f5d8-413e-a8fc-669342dfb53d" />
+
 
 ### Survival Modelling
 - Performance metrics (e.g., Accuracy, F1 score, RMSE)
