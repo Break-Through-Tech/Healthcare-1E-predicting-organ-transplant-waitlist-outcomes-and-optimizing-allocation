@@ -48,12 +48,18 @@ Not only does this project have real-world potential, but it will give us the ha
 
 ## 📊 **Data Exploration**
 - The OPTN Kidney Transplant Waitlist dataset was used, provided in a GZIP archive of 20.3 MB, containing 494,862 rows and 38 columns. 
-- Data exploration and preprocessing approaches
+- We excluded transplant data that would allow the model to cheat
 
-### Insights
-- Insights from your Exploratory Data Analysis (EDA)
-- Challenges and assumptions when working with the dataset(s)
-- Plots, charts, heatmaps, feature visualizations, sample dataset images
+### Encoding and Normalization
+
+#### BMI
+BMI measures body size from height and weight, and most adults fall between 18 and 40. Some patients in our data had impossible values, over 80 or under 10. We replaced those with the median BMI so we didn't lose the patients. We set the lower limit at 10 so children, who can have low BMIs, stay in the data.
+
+#### Functional status
+Functional status measures how well a patient can take care of themselves, from 10% (very ill) to 100% (fully independent). The data mixed an adult scale and a child scale, so we split it into two columns: life stage (adult or child) and functional percentage. Almost 13,000 patients had no usable score. We kept them as their own "unknown" group instead of dropping them.
+
+#### Time on dialysis
+Dialysis filters the blood when the kidneys stop working. We measured time on dialysis as the years between a patient's dialysis start date and the date they joined the waitlist. Patients who never had dialysis, or who started it after joining the waitlist, got zero. Twenty-five patients showed over 30 years on dialysis. We checked, and their start dates go back to 1970, so those durations are real and not errors.
 
 ---
 
