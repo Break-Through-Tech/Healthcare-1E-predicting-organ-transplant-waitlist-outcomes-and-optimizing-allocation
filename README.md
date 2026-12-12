@@ -89,10 +89,9 @@ Dialysis filters the blood when the kidneys stop working. We measured time on di
 - Baseline: v1 scored ROC-AUC 0.6925, partly from leaked fields; without them it is 0.6801, and the final model reaches 0.6822.
 
 ### Survival Modelling
-- Model(s) used (e.g., CNN with transfer learning, regression models)
-- Feature selection and Hyperparameter tuning strategies
-- Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
-
+- We used a penalized Cox model
+- Target: time until death or becoming too sick for a transplant
+- We got a baseline C index of 0.68 without stratification but with 5-fold cross-validation
 ---
 
 ## 📈 **Results & Key Findings**
@@ -136,10 +135,9 @@ The best model across 35 configurations achieved an accuracy of 0.66, precision 
 
 
 ### Survival Modelling
-- Performance metrics (e.g., Accuracy, F1 score, RMSE)
-- How your model performed
-- Insights from evaluating model fairness
-- Visualizations: Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+- Reached a C-index of 0.73
+- Improvements via stratification by dialysis time and grouped features for age, cPRA, BMI, and dialysis
+<img width="606" height="337" alt="image" src="https://github.com/user-attachments/assets/93ff8e35-70a6-45c6-9926-30654d41258c" />
 
 ---
 
